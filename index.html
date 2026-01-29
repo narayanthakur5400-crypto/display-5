@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        section h2 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+        }
+
+        /* Lists */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        /* Skills Grid */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+
+        .skill-item {
+            background: #ecf0f1;
+            padding: 8px;
+            text-align: center;
+            border-radius: 4px;
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job h3 {
+            color: #34495e;
+        }
+
+        .job span {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* Contact */
+        .contact p {
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Your Name</h1>
+            <p>Web Developer | Software Engineer</p>
+        </header>
+
+        <section>
+            <h2>Personal Details</h2>
+            <ul>
+                <li><strong>Date of Birth:</strong> 01 January 2000</li>
+                <li><strong>Address:</strong> Your City, Your Country</li>
+                <li><strong>Nationality:</strong> Your Nationality</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <strong>Bachelor of Computer Science</strong><br>
+                    XYZ University (2020 – 2024)
+                </li>
+                <li>
+                    <strong>High School</strong><br>
+                    ABC School (2018 – 2020)
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">Problem Solving</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+
+            <div class="job">
+                <h3>Web Developer Intern</h3>
+                <span>ABC Company | 2023</span>
+                <p>
+                    Developed responsive web pages using HTML and CSS.
+                    Assisted in debugging and improving website performance.
+                </p>
+            </div>
+
+            <div class="job">
+                <h3>Freelance Developer</h3>
+                <span>2022 – Present</span>
+                <p>
+                    Built personal and small business websites.
+                    Worked directly with clients to gather requirements.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Information</h2>
+            <p><strong>Email:</strong> yourname@email.com</p>
+            <p><strong>Phone:</strong> +123 456 7890</p>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/yourname</p>
+        </section>
+
+        <footer>
+            © 2026 Your Name
+        </footer>
+
+    </div>
+
+</body>
+</html>
